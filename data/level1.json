@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "statement": "Une journée sur la planète Vénus dure plus longtemps qu'une année sur Vénus.",
+    "category": "Vrai",
+    "explanation": "C'est un fait scientifique avéré ! Vénus tourne tellement lentement sur elle-même (243 jours terrestres) que cela prend plus de temps que de faire le tour du soleil (225 jours terrestres)."
+  },
+  {
+    "id": 2,
+    "statement": "Le premier tweet de l'histoire a été écrit par Bill Gates en 2006 : 'Je découvre enfin cet oiseau bleu'.",
+    "category": "Inventé",
+    "explanation": "Hallucination typique de l'IA ! Elle mélange des éléments logiques (Bill Gates, 2006, l'oiseau bleu) pour créer une fausse anecdote. Le premier tweet a été écrit par Jack Dorsey, le fondateur de Twitter."
+  },
+  {
+    "id": 3,
+    "statement": "Une étude de l'Université de Stanford publiée le mois dernier montre que les jeunes de 15 ans passent en moyenne 4h12 par jour sur TikTok.",
+    "category": "Plausible",
+    "explanation": "C'est le piège parfait ! L'IA invente souvent des études scientifiques (Stanford est un grand classique) et donne des chiffres très précis (4h12) pour faire sérieux. Sans lien vers l'étude, c'est juste 'plausible', il faut absolument vérifier."
+  },
+  {
+    "id": 4,
+    "statement": "Il pleut littéralement des diamants sur des planètes géantes comme Jupiter et Saturne.",
+    "category": "Vrai",
+    "explanation": "C'est fou, mais c'est vrai. Les scientifiques ont confirmé que la pression extrême et les tempêtes sur ces planètes transforment le méthane en carbone, qui tombe ensuite sous forme de diamants."
+  },
+  {
+    "id": 5,
+    "statement": "Les pyramides d'Égypte ont été construites par des millions d'esclaves, comme le prouvent des parchemins retrouvés à Alexandrie en 1999.",
+    "category": "Inventé",
+    "explanation": "Faux ! Les archéologues ont prouvé que les pyramides ont été construites par des ouvriers rémunérés et respectés. L'IA a inventé cette histoire de 'parchemins de 1999' pour donner du poids à un mythe très répandu."
+  }
+]

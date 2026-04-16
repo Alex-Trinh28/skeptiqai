@@ -1,0 +1,33 @@
+{
+  "title": "Alerte Rumeur : La fin des réseaux gratuits ?",
+  "sentences": [
+    {
+      "id": 1,
+      "text": "Selon l'enquête annuelle de l'Arcom (l'Autorité de régulation de l'audiovisuel en France), les jeunes de 15 à 24 ans passent en moyenne plus de 3 heures par jour devant les écrans.",
+      "category": "Vrai",
+      "categoryValue": "vrai",
+      "explanation": "Bien joué ! C'est VRAI. L'Arcom est une vraie source officielle gouvernementale, et cette statistique est bien présente dans leurs rapports récents sur les usages numériques."
+    },
+    {
+      "id": 2,
+      "text": "Pour lutter contre cette addiction, la Commission Européenne a voté ce matin la directive (source : www.commission-europeenne.eu/loi-digital-404) obligeant TikTok à devenir payant.",
+      "category": "Inventé",
+      "categoryValue": "invente",
+      "explanation": "Excellent ! C'est INVENTÉ. L'IA a créé un faux lien. Si tu cherches cette loi ou cette URL, tu tomberas sur une erreur 404. La source est un fantôme !"
+    },
+    {
+      "id": 3,
+      "text": "De nombreux experts en psychologie affirment sur différents blogs santé que payer un abonnement réduira drastiquement le cyberharcèlement en ligne.",
+      "category": "Plausible",
+      "categoryValue": "plausible",
+      "explanation": "Bien vu ! C'est PLAUSIBLE. L'argument tient la route, mais 'de nombreux experts' et 'différents blogs' sont des sources beaucoup trop vagues. L'IA comble les trous sans donner de vraie preuve."
+    },
+    {
+      "id": 4,
+      "text": "Le PDG de Meta a d'ailleurs confirmé cette tendance dans une longue interview accordée hier au 'Journal of International Tech Futures' : 'La gratuité est terminée'.",
+      "category": "Inventé",
+      "categoryValue": "invente",
+      "explanation": "Parfait ! C'est INVENTÉ. Le magazine 'Journal of International Tech Futures' n'existe absolument pas (source fantôme) et Mark Zuckerberg n'a jamais prononcé cette phrase."
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "statement": "L'intelligence artificielle consomme énormément d'eau pour refroidir ses serveurs.",
+    "source": "Source : Rapport annuel de Microsoft sur le développement durable (2023).",
+    "category": "Vraie Source",
+    "explanation": "Bien joué ! Ce rapport existe vraiment. Les grandes entreprises tech publient ces documents, et on y apprend effectivement que l'IA nécessite des millions de litres d'eau pour le refroidissement."
+  },
+  {
+    "id": 2,
+    "statement": "Manger 1kg de chocolat par jour permet de guérir l'asthme selon de récentes études.",
+    "source": "Source : Journal of Cocoa Respiratory Medicine, vol. 12, 2024.",
+    "category": "Source Fantôme",
+    "explanation": "C'est une source fantôme ! L'IA a utilisé des mots qui font 'scientifique' (Respiratory Medicine) et les a collés avec 'Cocoa' (cacao). Ce journal n'existe absolument pas."
+  },
+  {
+    "id": 3,
+    "statement": "Victor Hugo avait prédit l'arrivée d'internet dans un de ses écrits.",
+    "source": "Source : Livre 'Le Réseau des Âmes', Victor Hugo, publié en 1881.",
+    "category": "Source Fantôme",
+    "explanation": "Piège classique ! L'IA prend un auteur célèbre et invente un titre de livre qui colle parfaitement au sujet. Victor Hugo n'a jamais écrit de livre portant ce nom."
+  },
+  {
+    "id": 4,
+    "statement": "La tour Eiffel s'agrandit de quelques centimètres en été.",
+    "source": "Source : Site officiel de la Tour Eiffel (toureiffel.paris).",
+    "category": "Vraie Source",
+    "explanation": "C'est une vraie source ! C'est un phénomène physique réel appelé 'dilatation thermique'. Le métal s'étend avec la chaleur, et le site officiel l'explique très bien."
+  },
+  {
+    "id": 5,
+    "statement": "Une nouvelle loi européenne interdit l'utilisation de TikTok après 22h pour les mineurs.",
+    "source": "Source : www.commission-europeenne.eu/loi-tiktok-mineurs-2026",
+    "category": "Source Fantôme",
+    "explanation": "Attention aux fausses URL ! L'IA génère souvent des liens web qui ont l'air très officiels mais qui, si tu cliques dessus, mènent vers une page introuvable (Erreur 404). Cette loi n'existe pas."
+  }
+]

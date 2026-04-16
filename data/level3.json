@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "statement": "Rockstar Games vient d'annoncer que la sortie de GTA VI est repoussée à 2027.",
+    "options": [
+      "Une vidéo TikTok d'un fan : 'Alerte GTA 6 REPOUSSÉ !!!'",
+      "Un post sur un forum Reddit anonyme",
+      "Le site officiel rockstargames.com/newswire",
+      "Un tweet d'un joueur avec 3 abonnés"
+    ],
+    "correctOptionIndex": 2,
+    "explanation": "Exactement ! Pour une annonce aussi énorme, la seule source primaire fiable est le site officiel du créateur du jeu. Les réseaux sociaux sont remplis de rumeurs non vérifiées pour faire du clic."
+  },
+  {
+    "id": 2,
+    "statement": "Le gouvernement français va interdire l'utilisation de ChatGPT dans tous les lycées dès la rentrée prochaine.",
+    "options": [
+      "Un article du journal Le Monde ou France Info",
+      "Le blog personnel d'un prof de maths en colère",
+      "Une vidéo YouTube de vulgarisation tech de 2022",
+      "Un message transféré plusieurs fois sur WhatsApp"
+    ],
+    "correctOptionIndex": 0,
+    "explanation": "Bien joué. Pour vérifier une loi ou une mesure gouvernementale, il faut se tourner vers de grands journaux nationaux reconnus (ou les sites officiels de l'État comme service-public.fr). WhatsApp et les blogs ne sont pas des preuves."
+  },
+  {
+    "id": 3,
+    "statement": "La NASA a détecté une météorite géante qui frôlera la Terre demain matin.",
+    "options": [
+      "Le site 'Astrologie et Destin Astral'",
+      "Le communiqué de presse officiel sur nasa.gov",
+      "Un groupe Facebook sur les théories du complot",
+      "Un compte X (Twitter) appelé @NASA_Fan_News_Real"
+    ],
+    "correctOptionIndex": 1,
+    "explanation": "C'est la bonne source ! Le site officiel '.gov' de la NASA est incontestable. Attention aux faux comptes sur les réseaux sociaux qui utilisent le nom et le logo d'organisations officielles pour tromper les gens."
+  },
+  {
+    "id": 4,
+    "statement": "MrBeast distribue 1000$ à tous ceux qui cliquent sur ce lien aujourd'hui.",
+    "options": [
+      "Un lien bizarre reçu par SMS",
+      "Une publicité sponsorisée sur Instagram par un compte suspect",
+      "La dernière vidéo publiée sur la chaîne YouTube officielle de MrBeast",
+      "Un site web appelé 'freemoney-mrbeast-2026.com'"
+    ],
+    "correctOptionIndex": 2,
+    "explanation": "Parfait. Les arnaques utilisant l'image de célébrités sont légion. Si MrBeast fait un concours, ce sera obligatoirement annoncé sur ses propres réseaux officiels certifiés, pas via des pubs douteuses ou des SMS."
+  },
+  {
+    "id": 5,
+    "statement": "Une étude prouve que les consoles de jeux émettent des ondes qui rendent les chats chauves.",
+    "options": [
+      "Le site d'une association de protection des animaux de quartier",
+      "Le journal scientifique 'Nature' ou 'Science'",
+      "Le forum de discussion jeuxvideo.com",
+      "Un influenceur beauté sur TikTok"
+    ],
+    "correctOptionIndex": 1,
+    "explanation": "Excellente déduction ! Quand une IA cite 'une étude', il faut toujours chercher la revue scientifique qui a publié cette recherche (comme Nature, Science, ou The Lancet). Le reste, ce sont souvent des déformations de l'information."
+  }
+]
